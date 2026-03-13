@@ -13,6 +13,7 @@ import {
   HumanDelaySchema,
   TypingModeSchema,
 } from "./zod-schema.core.js";
+import { SwarmSchema } from "./zod-schema.swarm.js";
 
 export const AgentDefaultsSchema = z
   .object({
@@ -191,6 +192,7 @@ export const AgentDefaultsSchema = z
       .strict()
       .optional(),
     sandbox: AgentSandboxSchema,
+    swarm: SwarmSchema,
   })
   .strict()
   .optional();

@@ -6,6 +6,7 @@ import type {
   HumanDelayConfig,
   TypingMode,
 } from "./types.base.js";
+import type { SwarmConfig } from "./types.swarm.js";
 import type { MemorySearchConfig } from "./types.tools.js";
 
 export type AgentModelEntryConfig = {
@@ -284,6 +285,8 @@ export type AgentDefaultsConfig = {
   };
   /** Optional sandbox settings for non-main sessions. */
   sandbox?: AgentSandboxConfig;
+  /** Multi-agent swarm orchestration settings (roles, teams, preflight). */
+  swarm?: SwarmConfig;
 };
 
 export type AgentCompactionMode = "default" | "safeguard";

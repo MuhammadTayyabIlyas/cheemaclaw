@@ -160,6 +160,15 @@ const entries: SubCliEntry[] = [
     },
   },
   {
+    name: "swarm",
+    description: "Multi-agent swarm orchestration",
+    hasSubcommands: true,
+    register: async (program) => {
+      const mod = await import("../swarm-cli.js");
+      mod.registerSwarmCli(program);
+    },
+  },
+  {
     name: "dns",
     description: "DNS helpers for wide-area discovery (Tailscale + CoreDNS)",
     hasSubcommands: true,
